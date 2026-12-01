@@ -1,7 +1,7 @@
 {
   "name": "wiki-server",
   "description": "A Federated Wiki Server",
-  "version": "0.28.2",
+  "version": "0.29.0-rc.0",
   "type": "module",
   "author": {
     "name": "Ward Cunningham",
